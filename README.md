@@ -40,6 +40,92 @@
 
 </div>
 
+<!-- ===== ANIMATED FEATURED PROJECTS ===== -->
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=48&lines=CampusAR+%7C+Offline-First+Campus+Navigation;Nova+Fintech+%7C+Mobile+Product+Engineering;Automotive+Classification+%7C+Reproducible+Research;Student+Performance+%7C+End-to-End+ML;Chicken+Disease+Classification+%7C+Computer+Vision;Free+Campus+Map+%7C+OpenStreetMap+Navigation"
+    alt="Featured projects: CampusAR, Nova Fintech, Automotive Classification, Student Performance Prediction, Chicken Disease Classification, and Free Campus Map"
+  />
+</p>
+
+<p align="center">
+  <sub>A selection of mobile engineering, applied machine learning, computer vision, and reproducible research projects.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rahat-codes/campusar">01 · CampusAR</a></h3>
+      <p>Offline-first campus navigation MVP with on-device A* walking routes, building search, location awareness, and an AR-guidance foundation.</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,sqlite" height="34" alt="Flutter, Dart, Python, FastAPI, and SQLite logos" />
+      </p>
+      <a href="https://github.com/rahat-codes/campusar">Explore repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rahat-codes/nova_fintech">02 · Nova Fintech</a></h3>
+      <p>Flutter fintech app prototype focused on polished mobile UI, modular architecture, declarative navigation, and state-management foundations.</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=flutter,dart" height="34" alt="Flutter and Dart logos" />
+        <img src="https://img.shields.io/badge/Riverpod-2D3748?style=flat-square" height="22" alt="Riverpod" />
+        <img src="https://img.shields.io/badge/GoRouter-334155?style=flat-square" height="22" alt="GoRouter" />
+      </p>
+      <a href="https://github.com/rahat-codes/nova_fintech">Explore repository ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rahat-codes/automotive-classification-reproducible-project">03 · Automotive Classification</a></h3>
+      <p>Reproducible cross-dataset evaluation of vehicle-type classifiers, with leakage-aware pipelines, statistical auditing, and documented research methodology.</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python" height="34" alt="Python logo" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" height="22" alt="scikit-learn logo" />
+        <img src="https://img.shields.io/badge/Research-475569?style=flat-square&logo=readthedocs&logoColor=white" height="22" alt="Research" />
+      </p>
+      <a href="https://github.com/rahat-codes/automotive-classification-reproducible-project">Explore repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rahat-codes/mlproject">04 · Student Performance Prediction</a></h3>
+      <p>End-to-end ML workflow predicting mathematics scores, from data ingestion and preprocessing to model comparison and a Flask prediction interface.</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python,flask" height="34" alt="Python and Flask logos" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" height="22" alt="scikit-learn logo" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="22" alt="Pandas logo" />
+      </p>
+      <a href="https://github.com/rahat-codes/mlproject">Explore repository ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rahat-codes/Chicken-Disease-Classification-Project">05 · Chicken Disease Classification</a></h3>
+      <p>Structured image-classification project with configurable training stages and a reusable deep-learning workflow.</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python,tensorflow" height="34" alt="Python and TensorFlow logos" />
+        <img src="https://img.shields.io/badge/Computer_Vision-475569?style=flat-square&logo=opencv&logoColor=white" height="22" alt="Computer vision" />
+      </p>
+      <a href="https://github.com/rahat-codes/Chicken-Disease-Classification-Project">Explore repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rahat-codes/free_campus_map">06 · Free Campus Map</a></h3>
+      <p>Flutter campus-navigation prototype combining interactive maps, OpenStreetMap place discovery, device location, and walking-route requests.</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=flutter,dart" height="34" alt="Flutter and Dart logos" />
+        <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" height="22" alt="OpenStreetMap logo" />
+      </p>
+      <a href="https://github.com/rahat-codes/free_campus_map">Explore repository ↗</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/rahat-codes?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
+  </a>
+</p>
+
 <!-- ===== SOCIAL BADGES ===== -->
 
 <br/>
